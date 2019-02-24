@@ -1,3 +1,3 @@
 Welcome to the Project-Euler wiki!
 
-Please see the questions page for more information. 
+These solutions are written in Python 2.7. 
